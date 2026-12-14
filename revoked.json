@@ -2,9 +2,7 @@
   "payload": {
     "cstids": [],
     "issued": "2026-12-14",
-    "wstids": [
-      "WST-18DF9F9A"
-    ]
+    "wstids": []
   },
-  "signature": "eef5a1df5b3280ec9616c762adf3ad3bfc5c0ba3f01b9cfee23e638ef39f3cc424466d89f97dc227420c2249042bf56fb9cc1f2b240ae4a93549359e6e981a04"
+  "signature": "614fc56d9909e8abc545a7f4af8f50387646e1bf8ce6138faf62325a6f5af2605b205a25b45131329aeb4de97cb83ad6d92fbef577a2ba43af869110ebc8e409"
 }
